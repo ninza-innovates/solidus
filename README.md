@@ -1,3 +1,5 @@
+> **Fork notice:** This repository is a copy of [solidusio/solidus](https://github.com/solidusio/solidus), maintained by its original authors. All credit for the original work goes to them. It's licensed under the upstream project's license (BSD-3-Clause).
+
 <img width="250" src="./logo.svg" alt="Solidus logo">
 
 # Solidus
